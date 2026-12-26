@@ -1,0 +1,1915 @@
+[
+  {
+    "id": "ru-folk-bereza",
+    "title": "Во поле берёза стояла",
+    "artist": "Traditional",
+    "language": "russian",
+    "genre": "folk",
+    "difficulty": "easy",
+    "audioPath": null,
+    "coverPath": null,
+    "lines": [
+      {
+        "startMs": 2000,
+        "endMs": 5500,
+        "original": "Во поле берёза стояла,",
+        "pronunciation": "VO PA-LYE BEE-RYO-ZA STA-YA-LA",
+        "translation": "In the field a birch tree stood,",
+        "words": [
+          {
+            "original": "Во",
+            "pronunciation": "VO",
+            "meaning": "in, on",
+            "charStart": 0,
+            "charEnd": 2
+          },
+          {
+            "original": "поле",
+            "pronunciation": "PA-LYE",
+            "meaning": "field",
+            "charStart": 3,
+            "charEnd": 7
+          },
+          {
+            "original": "берёза",
+            "pronunciation": "BEE-RYO-ZA",
+            "meaning": "birch tree",
+            "charStart": 8,
+            "charEnd": 14
+          },
+          {
+            "original": "стояла",
+            "pronunciation": "STA-YA-LA",
+            "meaning": "stood, was standing",
+            "charStart": 15,
+            "charEnd": 21
+          }
+        ]
+      },
+      {
+        "startMs": 5500,
+        "endMs": 9000,
+        "original": "Во поле кудрявая стояла.",
+        "pronunciation": "VO PA-LYE KOO-DRYA-VA-YA STA-YA-LA",
+        "translation": "In the field a leafy one stood.",
+        "words": [
+          {
+            "original": "Во",
+            "pronunciation": "VO",
+            "meaning": "in, on",
+            "charStart": 0,
+            "charEnd": 2
+          },
+          {
+            "original": "поле",
+            "pronunciation": "PA-LYE",
+            "meaning": "field",
+            "charStart": 3,
+            "charEnd": 7
+          },
+          {
+            "original": "кудрявая",
+            "pronunciation": "KOO-DRYA-VA-YA",
+            "meaning": "curly; here, leafy",
+            "charStart": 8,
+            "charEnd": 16
+          },
+          {
+            "original": "стояла",
+            "pronunciation": "STA-YA-LA",
+            "meaning": "stood, was standing",
+            "charStart": 17,
+            "charEnd": 23
+          }
+        ]
+      },
+      {
+        "startMs": 9000,
+        "endMs": 12500,
+        "original": "Люли, люли, стояла.",
+        "pronunciation": "LYOO-LEE LYOO-LEE STA-YA-LA",
+        "translation": "Lyuli, lyuli, it stood.",
+        "words": [
+          {
+            "original": "Люли",
+            "pronunciation": "LYOO-LEE",
+            "meaning": "a singing refrain with no meaning, like \"la la\"",
+            "charStart": 0,
+            "charEnd": 4
+          },
+          {
+            "original": "люли",
+            "pronunciation": "LYOO-LEE",
+            "meaning": "a singing refrain with no meaning, like \"la la\"",
+            "charStart": 6,
+            "charEnd": 10
+          },
+          {
+            "original": "стояла",
+            "pronunciation": "STA-YA-LA",
+            "meaning": "stood, was standing",
+            "charStart": 12,
+            "charEnd": 18
+          }
+        ]
+      },
+      {
+        "startMs": 12500,
+        "endMs": 16000,
+        "original": "Люли, люли, стояла.",
+        "pronunciation": "LYOO-LEE LYOO-LEE STA-YA-LA",
+        "translation": "Lyuli, lyuli, it stood.",
+        "words": [
+          {
+            "original": "Люли",
+            "pronunciation": "LYOO-LEE",
+            "meaning": "a singing refrain with no meaning, like \"la la\"",
+            "charStart": 0,
+            "charEnd": 4
+          },
+          {
+            "original": "люли",
+            "pronunciation": "LYOO-LEE",
+            "meaning": "a singing refrain with no meaning, like \"la la\"",
+            "charStart": 6,
+            "charEnd": 10
+          },
+          {
+            "original": "стояла",
+            "pronunciation": "STA-YA-LA",
+            "meaning": "stood, was standing",
+            "charStart": 12,
+            "charEnd": 18
+          }
+        ]
+      },
+      {
+        "startMs": 16000,
+        "endMs": 19500,
+        "original": "Некому берёзу заломати,",
+        "pronunciation": "NYE-KA-MOO BEE-RYO-ZOO ZA-LA-MA-TEE",
+        "translation": "There is no one to bend the birch,",
+        "words": [
+          {
+            "original": "Некому",
+            "pronunciation": "NYE-KA-MOO",
+            "meaning": "there is no one to",
+            "charStart": 0,
+            "charEnd": 6
+          },
+          {
+            "original": "берёзу",
+            "pronunciation": "BEE-RYO-ZOO",
+            "meaning": "birch tree (object form)",
+            "charStart": 7,
+            "charEnd": 13
+          },
+          {
+            "original": "заломати",
+            "pronunciation": "ZA-LA-MA-TEE",
+            "meaning": "to bend or break (old form of заломать)",
+            "charStart": 14,
+            "charEnd": 22
+          }
+        ]
+      },
+      {
+        "startMs": 19500,
+        "endMs": 23000,
+        "original": "Некому кудряву заломати.",
+        "pronunciation": "NYE-KA-MOO KOO-DRYA-VOO ZA-LA-MA-TEE",
+        "translation": "There is no one to bend the leafy one.",
+        "words": [
+          {
+            "original": "Некому",
+            "pronunciation": "NYE-KA-MOO",
+            "meaning": "there is no one to",
+            "charStart": 0,
+            "charEnd": 6
+          },
+          {
+            "original": "кудряву",
+            "pronunciation": "KOO-DRYA-VOO",
+            "meaning": "curly, leafy one (old short form)",
+            "charStart": 7,
+            "charEnd": 14
+          },
+          {
+            "original": "заломати",
+            "pronunciation": "ZA-LA-MA-TEE",
+            "meaning": "to bend or break (old form of заломать)",
+            "charStart": 15,
+            "charEnd": 23
+          }
+        ]
+      },
+      {
+        "startMs": 23000,
+        "endMs": 26500,
+        "original": "Люли, люли, заломати.",
+        "pronunciation": "LYOO-LEE LYOO-LEE ZA-LA-MA-TEE",
+        "translation": "Lyuli, lyuli, to bend it.",
+        "words": [
+          {
+            "original": "Люли",
+            "pronunciation": "LYOO-LEE",
+            "meaning": "a singing refrain with no meaning, like \"la la\"",
+            "charStart": 0,
+            "charEnd": 4
+          },
+          {
+            "original": "люли",
+            "pronunciation": "LYOO-LEE",
+            "meaning": "a singing refrain with no meaning, like \"la la\"",
+            "charStart": 6,
+            "charEnd": 10
+          },
+          {
+            "original": "заломати",
+            "pronunciation": "ZA-LA-MA-TEE",
+            "meaning": "to bend or break (old form of заломать)",
+            "charStart": 12,
+            "charEnd": 20
+          }
+        ]
+      },
+      {
+        "startMs": 26500,
+        "endMs": 30000,
+        "original": "Люли, люли, заломати.",
+        "pronunciation": "LYOO-LEE LYOO-LEE ZA-LA-MA-TEE",
+        "translation": "Lyuli, lyuli, to bend it.",
+        "words": [
+          {
+            "original": "Люли",
+            "pronunciation": "LYOO-LEE",
+            "meaning": "a singing refrain with no meaning, like \"la la\"",
+            "charStart": 0,
+            "charEnd": 4
+          },
+          {
+            "original": "люли",
+            "pronunciation": "LYOO-LEE",
+            "meaning": "a singing refrain with no meaning, like \"la la\"",
+            "charStart": 6,
+            "charEnd": 10
+          },
+          {
+            "original": "заломати",
+            "pronunciation": "ZA-LA-MA-TEE",
+            "meaning": "to bend or break (old form of заломать)",
+            "charStart": 12,
+            "charEnd": 20
+          }
+        ]
+      },
+      {
+        "startMs": 30000,
+        "endMs": 33500,
+        "original": "Я ж пойду, погуляю,",
+        "pronunciation": "YA SH PIE-DOO PA-GOO-LYA-YOO",
+        "translation": "So I will go, I will take a walk,",
+        "words": [
+          {
+            "original": "Я",
+            "pronunciation": "YA",
+            "meaning": "I",
+            "charStart": 0,
+            "charEnd": 1
+          },
+          {
+            "original": "ж",
+            "pronunciation": "SH",
+            "meaning": "adds emphasis, like \"well then\"",
+            "charStart": 2,
+            "charEnd": 3
+          },
+          {
+            "original": "пойду",
+            "pronunciation": "PIE-DOO",
+            "meaning": "I will go",
+            "charStart": 4,
+            "charEnd": 9
+          },
+          {
+            "original": "погуляю",
+            "pronunciation": "PA-GOO-LYA-YOO",
+            "meaning": "I will take a walk",
+            "charStart": 11,
+            "charEnd": 18
+          }
+        ]
+      },
+      {
+        "startMs": 33500,
+        "endMs": 37000,
+        "original": "Я ж пойду, погуляю,",
+        "pronunciation": "YA SH PIE-DOO PA-GOO-LYA-YOO",
+        "translation": "So I will go, I will take a walk,",
+        "words": [
+          {
+            "original": "Я",
+            "pronunciation": "YA",
+            "meaning": "I",
+            "charStart": 0,
+            "charEnd": 1
+          },
+          {
+            "original": "ж",
+            "pronunciation": "SH",
+            "meaning": "adds emphasis, like \"well then\"",
+            "charStart": 2,
+            "charEnd": 3
+          },
+          {
+            "original": "пойду",
+            "pronunciation": "PIE-DOO",
+            "meaning": "I will go",
+            "charStart": 4,
+            "charEnd": 9
+          },
+          {
+            "original": "погуляю",
+            "pronunciation": "PA-GOO-LYA-YOO",
+            "meaning": "I will take a walk",
+            "charStart": 11,
+            "charEnd": 18
+          }
+        ]
+      },
+      {
+        "startMs": 37000,
+        "endMs": 40500,
+        "original": "Люли, люли, погуляю.",
+        "pronunciation": "LYOO-LEE LYOO-LEE PA-GOO-LYA-YOO",
+        "translation": "Lyuli, lyuli, I will walk.",
+        "words": [
+          {
+            "original": "Люли",
+            "pronunciation": "LYOO-LEE",
+            "meaning": "a singing refrain with no meaning, like \"la la\"",
+            "charStart": 0,
+            "charEnd": 4
+          },
+          {
+            "original": "люли",
+            "pronunciation": "LYOO-LEE",
+            "meaning": "a singing refrain with no meaning, like \"la la\"",
+            "charStart": 6,
+            "charEnd": 10
+          },
+          {
+            "original": "погуляю",
+            "pronunciation": "PA-GOO-LYA-YOO",
+            "meaning": "I will take a walk",
+            "charStart": 12,
+            "charEnd": 19
+          }
+        ]
+      },
+      {
+        "startMs": 40500,
+        "endMs": 44000,
+        "original": "Люли, люли, погуляю.",
+        "pronunciation": "LYOO-LEE LYOO-LEE PA-GOO-LYA-YOO",
+        "translation": "Lyuli, lyuli, I will walk.",
+        "words": [
+          {
+            "original": "Люли",
+            "pronunciation": "LYOO-LEE",
+            "meaning": "a singing refrain with no meaning, like \"la la\"",
+            "charStart": 0,
+            "charEnd": 4
+          },
+          {
+            "original": "люли",
+            "pronunciation": "LYOO-LEE",
+            "meaning": "a singing refrain with no meaning, like \"la la\"",
+            "charStart": 6,
+            "charEnd": 10
+          },
+          {
+            "original": "погуляю",
+            "pronunciation": "PA-GOO-LYA-YOO",
+            "meaning": "I will take a walk",
+            "charStart": 12,
+            "charEnd": 19
+          }
+        ]
+      },
+      {
+        "startMs": 44000,
+        "endMs": 47500,
+        "original": "Белую берёзу заломаю,",
+        "pronunciation": "BYE-LOO-YOO BEE-RYO-ZOO ZA-LA-MA-YOO",
+        "translation": "I will bend the white birch,",
+        "words": [
+          {
+            "original": "Белую",
+            "pronunciation": "BYE-LOO-YOO",
+            "meaning": "white (object form)",
+            "charStart": 0,
+            "charEnd": 5
+          },
+          {
+            "original": "берёзу",
+            "pronunciation": "BEE-RYO-ZOO",
+            "meaning": "birch tree (object form)",
+            "charStart": 6,
+            "charEnd": 12
+          },
+          {
+            "original": "заломаю",
+            "pronunciation": "ZA-LA-MA-YOO",
+            "meaning": "I will bend or break",
+            "charStart": 13,
+            "charEnd": 20
+          }
+        ]
+      },
+      {
+        "startMs": 47500,
+        "endMs": 51000,
+        "original": "Белую берёзу заломаю,",
+        "pronunciation": "BYE-LOO-YOO BEE-RYO-ZOO ZA-LA-MA-YOO",
+        "translation": "I will bend the white birch,",
+        "words": [
+          {
+            "original": "Белую",
+            "pronunciation": "BYE-LOO-YOO",
+            "meaning": "white (object form)",
+            "charStart": 0,
+            "charEnd": 5
+          },
+          {
+            "original": "берёзу",
+            "pronunciation": "BEE-RYO-ZOO",
+            "meaning": "birch tree (object form)",
+            "charStart": 6,
+            "charEnd": 12
+          },
+          {
+            "original": "заломаю",
+            "pronunciation": "ZA-LA-MA-YOO",
+            "meaning": "I will bend or break",
+            "charStart": 13,
+            "charEnd": 20
+          }
+        ]
+      },
+      {
+        "startMs": 51000,
+        "endMs": 54500,
+        "original": "Люли, люли, заломаю.",
+        "pronunciation": "LYOO-LEE LYOO-LEE ZA-LA-MA-YOO",
+        "translation": "Lyuli, lyuli, I will bend it.",
+        "words": [
+          {
+            "original": "Люли",
+            "pronunciation": "LYOO-LEE",
+            "meaning": "a singing refrain with no meaning, like \"la la\"",
+            "charStart": 0,
+            "charEnd": 4
+          },
+          {
+            "original": "люли",
+            "pronunciation": "LYOO-LEE",
+            "meaning": "a singing refrain with no meaning, like \"la la\"",
+            "charStart": 6,
+            "charEnd": 10
+          },
+          {
+            "original": "заломаю",
+            "pronunciation": "ZA-LA-MA-YOO",
+            "meaning": "I will bend or break",
+            "charStart": 12,
+            "charEnd": 19
+          }
+        ]
+      },
+      {
+        "startMs": 54500,
+        "endMs": 58000,
+        "original": "Люли, люли, заломаю.",
+        "pronunciation": "LYOO-LEE LYOO-LEE ZA-LA-MA-YOO",
+        "translation": "Lyuli, lyuli, I will bend it.",
+        "words": [
+          {
+            "original": "Люли",
+            "pronunciation": "LYOO-LEE",
+            "meaning": "a singing refrain with no meaning, like \"la la\"",
+            "charStart": 0,
+            "charEnd": 4
+          },
+          {
+            "original": "люли",
+            "pronunciation": "LYOO-LEE",
+            "meaning": "a singing refrain with no meaning, like \"la la\"",
+            "charStart": 6,
+            "charEnd": 10
+          },
+          {
+            "original": "заломаю",
+            "pronunciation": "ZA-LA-MA-YOO",
+            "meaning": "I will bend or break",
+            "charStart": 12,
+            "charEnd": 19
+          }
+        ]
+      },
+      {
+        "startMs": 58000,
+        "endMs": 61500,
+        "original": "Срежу с берёзы три пруточка,",
+        "pronunciation": "SRYE-ZHOO Z BEE-RYO-ZY TREE PROO-TOCH-KA",
+        "translation": "I will cut three twigs from the birch,",
+        "words": [
+          {
+            "original": "Срежу",
+            "pronunciation": "SRYE-ZHOO",
+            "meaning": "I will cut off",
+            "charStart": 0,
+            "charEnd": 5
+          },
+          {
+            "original": "с",
+            "pronunciation": "Z",
+            "meaning": "from, off",
+            "charStart": 6,
+            "charEnd": 7
+          },
+          {
+            "original": "берёзы",
+            "pronunciation": "BEE-RYO-ZY",
+            "meaning": "of the birch tree",
+            "charStart": 8,
+            "charEnd": 14
+          },
+          {
+            "original": "три",
+            "pronunciation": "TREE",
+            "meaning": "three",
+            "charStart": 15,
+            "charEnd": 18
+          },
+          {
+            "original": "пруточка",
+            "pronunciation": "PROO-TOCH-KA",
+            "meaning": "little twigs",
+            "charStart": 19,
+            "charEnd": 27
+          }
+        ]
+      },
+      {
+        "startMs": 61500,
+        "endMs": 65000,
+        "original": "Срежу с берёзы три пруточка,",
+        "pronunciation": "SRYE-ZHOO Z BEE-RYO-ZY TREE PROO-TOCH-KA",
+        "translation": "I will cut three twigs from the birch,",
+        "words": [
+          {
+            "original": "Срежу",
+            "pronunciation": "SRYE-ZHOO",
+            "meaning": "I will cut off",
+            "charStart": 0,
+            "charEnd": 5
+          },
+          {
+            "original": "с",
+            "pronunciation": "Z",
+            "meaning": "from, off",
+            "charStart": 6,
+            "charEnd": 7
+          },
+          {
+            "original": "берёзы",
+            "pronunciation": "BEE-RYO-ZY",
+            "meaning": "of the birch tree",
+            "charStart": 8,
+            "charEnd": 14
+          },
+          {
+            "original": "три",
+            "pronunciation": "TREE",
+            "meaning": "three",
+            "charStart": 15,
+            "charEnd": 18
+          },
+          {
+            "original": "пруточка",
+            "pronunciation": "PROO-TOCH-KA",
+            "meaning": "little twigs",
+            "charStart": 19,
+            "charEnd": 27
+          }
+        ]
+      },
+      {
+        "startMs": 65000,
+        "endMs": 68500,
+        "original": "Люли, люли, три пруточка.",
+        "pronunciation": "LYOO-LEE LYOO-LEE TREE PROO-TOCH-KA",
+        "translation": "Lyuli, lyuli, three twigs.",
+        "words": [
+          {
+            "original": "Люли",
+            "pronunciation": "LYOO-LEE",
+            "meaning": "a singing refrain with no meaning, like \"la la\"",
+            "charStart": 0,
+            "charEnd": 4
+          },
+          {
+            "original": "люли",
+            "pronunciation": "LYOO-LEE",
+            "meaning": "a singing refrain with no meaning, like \"la la\"",
+            "charStart": 6,
+            "charEnd": 10
+          },
+          {
+            "original": "три",
+            "pronunciation": "TREE",
+            "meaning": "three",
+            "charStart": 12,
+            "charEnd": 15
+          },
+          {
+            "original": "пруточка",
+            "pronunciation": "PROO-TOCH-KA",
+            "meaning": "little twigs",
+            "charStart": 16,
+            "charEnd": 24
+          }
+        ]
+      },
+      {
+        "startMs": 68500,
+        "endMs": 72000,
+        "original": "Люли, люли, три пруточка.",
+        "pronunciation": "LYOO-LEE LYOO-LEE TREE PROO-TOCH-KA",
+        "translation": "Lyuli, lyuli, three twigs.",
+        "words": [
+          {
+            "original": "Люли",
+            "pronunciation": "LYOO-LEE",
+            "meaning": "a singing refrain with no meaning, like \"la la\"",
+            "charStart": 0,
+            "charEnd": 4
+          },
+          {
+            "original": "люли",
+            "pronunciation": "LYOO-LEE",
+            "meaning": "a singing refrain with no meaning, like \"la la\"",
+            "charStart": 6,
+            "charEnd": 10
+          },
+          {
+            "original": "три",
+            "pronunciation": "TREE",
+            "meaning": "three",
+            "charStart": 12,
+            "charEnd": 15
+          },
+          {
+            "original": "пруточка",
+            "pronunciation": "PROO-TOCH-KA",
+            "meaning": "little twigs",
+            "charStart": 16,
+            "charEnd": 24
+          }
+        ]
+      },
+      {
+        "startMs": 72000,
+        "endMs": 75500,
+        "original": "Сделаю три гудочка,",
+        "pronunciation": "ZDYE-LA-YOO TREE GOO-DOCH-KA",
+        "translation": "I will make three little fiddles,",
+        "words": [
+          {
+            "original": "Сделаю",
+            "pronunciation": "ZDYE-LA-YOO",
+            "meaning": "I will make",
+            "charStart": 0,
+            "charEnd": 6
+          },
+          {
+            "original": "три",
+            "pronunciation": "TREE",
+            "meaning": "three",
+            "charStart": 7,
+            "charEnd": 10
+          },
+          {
+            "original": "гудочка",
+            "pronunciation": "GOO-DOCH-KA",
+            "meaning": "little gudoks (an old Russian bowed fiddle)",
+            "charStart": 11,
+            "charEnd": 18
+          }
+        ]
+      },
+      {
+        "startMs": 75500,
+        "endMs": 79000,
+        "original": "Сделаю три гудочка,",
+        "pronunciation": "ZDYE-LA-YOO TREE GOO-DOCH-KA",
+        "translation": "I will make three little fiddles,",
+        "words": [
+          {
+            "original": "Сделаю",
+            "pronunciation": "ZDYE-LA-YOO",
+            "meaning": "I will make",
+            "charStart": 0,
+            "charEnd": 6
+          },
+          {
+            "original": "три",
+            "pronunciation": "TREE",
+            "meaning": "three",
+            "charStart": 7,
+            "charEnd": 10
+          },
+          {
+            "original": "гудочка",
+            "pronunciation": "GOO-DOCH-KA",
+            "meaning": "little gudoks (an old Russian bowed fiddle)",
+            "charStart": 11,
+            "charEnd": 18
+          }
+        ]
+      },
+      {
+        "startMs": 79000,
+        "endMs": 82500,
+        "original": "Люли, люли, три гудочка.",
+        "pronunciation": "LYOO-LEE LYOO-LEE TREE GOO-DOCH-KA",
+        "translation": "Lyuli, lyuli, three little fiddles.",
+        "words": [
+          {
+            "original": "Люли",
+            "pronunciation": "LYOO-LEE",
+            "meaning": "a singing refrain with no meaning, like \"la la\"",
+            "charStart": 0,
+            "charEnd": 4
+          },
+          {
+            "original": "люли",
+            "pronunciation": "LYOO-LEE",
+            "meaning": "a singing refrain with no meaning, like \"la la\"",
+            "charStart": 6,
+            "charEnd": 10
+          },
+          {
+            "original": "три",
+            "pronunciation": "TREE",
+            "meaning": "three",
+            "charStart": 12,
+            "charEnd": 15
+          },
+          {
+            "original": "гудочка",
+            "pronunciation": "GOO-DOCH-KA",
+            "meaning": "little gudoks (an old Russian bowed fiddle)",
+            "charStart": 16,
+            "charEnd": 23
+          }
+        ]
+      },
+      {
+        "startMs": 82500,
+        "endMs": 86000,
+        "original": "Люли, люли, три гудочка.",
+        "pronunciation": "LYOO-LEE LYOO-LEE TREE GOO-DOCH-KA",
+        "translation": "Lyuli, lyuli, three little fiddles.",
+        "words": [
+          {
+            "original": "Люли",
+            "pronunciation": "LYOO-LEE",
+            "meaning": "a singing refrain with no meaning, like \"la la\"",
+            "charStart": 0,
+            "charEnd": 4
+          },
+          {
+            "original": "люли",
+            "pronunciation": "LYOO-LEE",
+            "meaning": "a singing refrain with no meaning, like \"la la\"",
+            "charStart": 6,
+            "charEnd": 10
+          },
+          {
+            "original": "три",
+            "pronunciation": "TREE",
+            "meaning": "three",
+            "charStart": 12,
+            "charEnd": 15
+          },
+          {
+            "original": "гудочка",
+            "pronunciation": "GOO-DOCH-KA",
+            "meaning": "little gudoks (an old Russian bowed fiddle)",
+            "charStart": 16,
+            "charEnd": 23
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ru-ballad-ochi-chyornye",
+    "title": "Очи чёрные",
+    "artist": "Yevhen Hrebinka (words, 1843)",
+    "language": "russian",
+    "genre": "ballad",
+    "difficulty": "medium",
+    "audioPath": null,
+    "coverPath": null,
+    "lines": [
+      {
+        "startMs": 3000,
+        "endMs": 8000,
+        "original": "Очи чёрные, очи страстные,",
+        "pronunciation": "O-CHEE CHOR-NY-YE O-CHEE STRAS-NY-YE",
+        "translation": "Dark eyes, passionate eyes,",
+        "words": [
+          {
+            "original": "Очи",
+            "pronunciation": "O-CHEE",
+            "meaning": "eyes (poetic)",
+            "charStart": 0,
+            "charEnd": 3
+          },
+          {
+            "original": "чёрные",
+            "pronunciation": "CHOR-NY-YE",
+            "meaning": "black, dark",
+            "charStart": 4,
+            "charEnd": 10
+          },
+          {
+            "original": "очи",
+            "pronunciation": "O-CHEE",
+            "meaning": "eyes (poetic)",
+            "charStart": 12,
+            "charEnd": 15
+          },
+          {
+            "original": "страстные",
+            "pronunciation": "STRAS-NY-YE",
+            "meaning": "passionate",
+            "charStart": 16,
+            "charEnd": 25
+          }
+        ]
+      },
+      {
+        "startMs": 8000,
+        "endMs": 13000,
+        "original": "Очи жгучие и прекрасные!",
+        "pronunciation": "O-CHEE ZHGOO-CHEE-YE EE PREE-KRAS-NY-YE",
+        "translation": "Burning and beautiful eyes!",
+        "words": [
+          {
+            "original": "Очи",
+            "pronunciation": "O-CHEE",
+            "meaning": "eyes (poetic)",
+            "charStart": 0,
+            "charEnd": 3
+          },
+          {
+            "original": "жгучие",
+            "pronunciation": "ZHGOO-CHEE-YE",
+            "meaning": "burning",
+            "charStart": 4,
+            "charEnd": 10
+          },
+          {
+            "original": "и",
+            "pronunciation": "EE",
+            "meaning": "and",
+            "charStart": 11,
+            "charEnd": 12
+          },
+          {
+            "original": "прекрасные",
+            "pronunciation": "PREE-KRAS-NY-YE",
+            "meaning": "beautiful",
+            "charStart": 13,
+            "charEnd": 23
+          }
+        ]
+      },
+      {
+        "startMs": 13000,
+        "endMs": 18000,
+        "original": "Как люблю я вас, как боюсь я вас!",
+        "pronunciation": "KAK LYOO-BLYOO YA VAS KAK BA-YOOS YA VAS",
+        "translation": "How I love you, how I fear you!",
+        "words": [
+          {
+            "original": "Как",
+            "pronunciation": "KAK",
+            "meaning": "how",
+            "charStart": 0,
+            "charEnd": 3
+          },
+          {
+            "original": "люблю",
+            "pronunciation": "LYOO-BLYOO",
+            "meaning": "I love",
+            "charStart": 4,
+            "charEnd": 9
+          },
+          {
+            "original": "я",
+            "pronunciation": "YA",
+            "meaning": "I",
+            "charStart": 10,
+            "charEnd": 11
+          },
+          {
+            "original": "вас",
+            "pronunciation": "VAS",
+            "meaning": "you (object form)",
+            "charStart": 12,
+            "charEnd": 15
+          },
+          {
+            "original": "как",
+            "pronunciation": "KAK",
+            "meaning": "how",
+            "charStart": 17,
+            "charEnd": 20
+          },
+          {
+            "original": "боюсь",
+            "pronunciation": "BA-YOOS",
+            "meaning": "I fear",
+            "charStart": 21,
+            "charEnd": 26
+          },
+          {
+            "original": "я",
+            "pronunciation": "YA",
+            "meaning": "I",
+            "charStart": 27,
+            "charEnd": 28
+          },
+          {
+            "original": "вас",
+            "pronunciation": "VAS",
+            "meaning": "you (object form)",
+            "charStart": 29,
+            "charEnd": 32
+          }
+        ]
+      },
+      {
+        "startMs": 18000,
+        "endMs": 23000,
+        "original": "Знать, увидел вас я в недобрый час!",
+        "pronunciation": "ZNAT OO-VEE-DYEL VAS YA V NEE-DOB-RY CHAS",
+        "translation": "It seems I saw you in an ill-fated hour!",
+        "words": [
+          {
+            "original": "Знать",
+            "pronunciation": "ZNAT",
+            "meaning": "it seems, evidently (old use; usually \"to know\")",
+            "charStart": 0,
+            "charEnd": 5
+          },
+          {
+            "original": "увидел",
+            "pronunciation": "OO-VEE-DYEL",
+            "meaning": "saw",
+            "charStart": 7,
+            "charEnd": 13
+          },
+          {
+            "original": "вас",
+            "pronunciation": "VAS",
+            "meaning": "you (object form)",
+            "charStart": 14,
+            "charEnd": 17
+          },
+          {
+            "original": "я",
+            "pronunciation": "YA",
+            "meaning": "I",
+            "charStart": 18,
+            "charEnd": 19
+          },
+          {
+            "original": "в",
+            "pronunciation": "V",
+            "meaning": "in, at",
+            "charStart": 20,
+            "charEnd": 21
+          },
+          {
+            "original": "недобрый",
+            "pronunciation": "NEE-DOB-RY",
+            "meaning": "unkind, ill-fated",
+            "charStart": 22,
+            "charEnd": 30
+          },
+          {
+            "original": "час",
+            "pronunciation": "CHAS",
+            "meaning": "hour",
+            "charStart": 31,
+            "charEnd": 34
+          }
+        ]
+      },
+      {
+        "startMs": 23000,
+        "endMs": 28000,
+        "original": "Ох, недаром вы глубины темней!",
+        "pronunciation": "OKH NEE-DA-RAM VY GLOO-BEE-NY TEEM-NYEY",
+        "translation": "Oh, not for nothing are you darker than the deep!",
+        "words": [
+          {
+            "original": "Ох",
+            "pronunciation": "OKH",
+            "meaning": "oh",
+            "charStart": 0,
+            "charEnd": 2
+          },
+          {
+            "original": "недаром",
+            "pronunciation": "NEE-DA-RAM",
+            "meaning": "not for nothing, with good reason",
+            "charStart": 4,
+            "charEnd": 11
+          },
+          {
+            "original": "вы",
+            "pronunciation": "VY",
+            "meaning": "you",
+            "charStart": 12,
+            "charEnd": 14
+          },
+          {
+            "original": "глубины",
+            "pronunciation": "GLOO-BEE-NY",
+            "meaning": "than the deep, than the depths",
+            "charStart": 15,
+            "charEnd": 22
+          },
+          {
+            "original": "темней",
+            "pronunciation": "TEEM-NYEY",
+            "meaning": "darker",
+            "charStart": 23,
+            "charEnd": 29
+          }
+        ]
+      },
+      {
+        "startMs": 28000,
+        "endMs": 33000,
+        "original": "Вижу траур в вас по душе моей,",
+        "pronunciation": "VEE-ZHOO TRA-OOR V VAS PA DOO-SHE MA-YEY",
+        "translation": "I see in you mourning for my soul,",
+        "words": [
+          {
+            "original": "Вижу",
+            "pronunciation": "VEE-ZHOO",
+            "meaning": "I see",
+            "charStart": 0,
+            "charEnd": 4
+          },
+          {
+            "original": "траур",
+            "pronunciation": "TRA-OOR",
+            "meaning": "mourning",
+            "charStart": 5,
+            "charEnd": 10
+          },
+          {
+            "original": "в",
+            "pronunciation": "V",
+            "meaning": "in, at",
+            "charStart": 11,
+            "charEnd": 12
+          },
+          {
+            "original": "вас",
+            "pronunciation": "VAS",
+            "meaning": "you (object form)",
+            "charStart": 13,
+            "charEnd": 16
+          },
+          {
+            "original": "по",
+            "pronunciation": "PA",
+            "meaning": "for (someone mourned)",
+            "charStart": 17,
+            "charEnd": 19
+          },
+          {
+            "original": "душе",
+            "pronunciation": "DOO-SHE",
+            "meaning": "soul",
+            "charStart": 20,
+            "charEnd": 24
+          },
+          {
+            "original": "моей",
+            "pronunciation": "MA-YEY",
+            "meaning": "my",
+            "charStart": 25,
+            "charEnd": 29
+          }
+        ]
+      },
+      {
+        "startMs": 33000,
+        "endMs": 38000,
+        "original": "Вижу пламя в вас я победное:",
+        "pronunciation": "VEE-ZHOO PLA-MYA V VAS YA PA-BYED-NA-YE",
+        "translation": "I see in you a victorious flame:",
+        "words": [
+          {
+            "original": "Вижу",
+            "pronunciation": "VEE-ZHOO",
+            "meaning": "I see",
+            "charStart": 0,
+            "charEnd": 4
+          },
+          {
+            "original": "пламя",
+            "pronunciation": "PLA-MYA",
+            "meaning": "flame",
+            "charStart": 5,
+            "charEnd": 10
+          },
+          {
+            "original": "в",
+            "pronunciation": "V",
+            "meaning": "in, at",
+            "charStart": 11,
+            "charEnd": 12
+          },
+          {
+            "original": "вас",
+            "pronunciation": "VAS",
+            "meaning": "you (object form)",
+            "charStart": 13,
+            "charEnd": 16
+          },
+          {
+            "original": "я",
+            "pronunciation": "YA",
+            "meaning": "I",
+            "charStart": 17,
+            "charEnd": 18
+          },
+          {
+            "original": "победное",
+            "pronunciation": "PA-BYED-NA-YE",
+            "meaning": "victorious",
+            "charStart": 19,
+            "charEnd": 27
+          }
+        ]
+      },
+      {
+        "startMs": 38000,
+        "endMs": 43000,
+        "original": "Сожжено на нём сердце бедное.",
+        "pronunciation": "SAZH-ZHE-NO NA NYOM SYER-TSE BYED-NA-YE",
+        "translation": "A poor heart has been burned in it.",
+        "words": [
+          {
+            "original": "Сожжено",
+            "pronunciation": "SAZH-ZHE-NO",
+            "meaning": "burned up",
+            "charStart": 0,
+            "charEnd": 7
+          },
+          {
+            "original": "на",
+            "pronunciation": "NA",
+            "meaning": "on",
+            "charStart": 8,
+            "charEnd": 10
+          },
+          {
+            "original": "нём",
+            "pronunciation": "NYOM",
+            "meaning": "it (after a preposition)",
+            "charStart": 11,
+            "charEnd": 14
+          },
+          {
+            "original": "сердце",
+            "pronunciation": "SYER-TSE",
+            "meaning": "heart",
+            "charStart": 15,
+            "charEnd": 21
+          },
+          {
+            "original": "бедное",
+            "pronunciation": "BYED-NA-YE",
+            "meaning": "poor",
+            "charStart": 22,
+            "charEnd": 28
+          }
+        ]
+      },
+      {
+        "startMs": 43000,
+        "endMs": 48000,
+        "original": "Но не грустен я, не печален я,",
+        "pronunciation": "NO NEE GROOS-TYEN YA NEE PEE-CHA-LYEN YA",
+        "translation": "But I am not sad, I am not sorrowful,",
+        "words": [
+          {
+            "original": "Но",
+            "pronunciation": "NO",
+            "meaning": "but",
+            "charStart": 0,
+            "charEnd": 2
+          },
+          {
+            "original": "не",
+            "pronunciation": "NEE",
+            "meaning": "not",
+            "charStart": 3,
+            "charEnd": 5
+          },
+          {
+            "original": "грустен",
+            "pronunciation": "GROOS-TYEN",
+            "meaning": "sad",
+            "charStart": 6,
+            "charEnd": 13
+          },
+          {
+            "original": "я",
+            "pronunciation": "YA",
+            "meaning": "I",
+            "charStart": 14,
+            "charEnd": 15
+          },
+          {
+            "original": "не",
+            "pronunciation": "NEE",
+            "meaning": "not",
+            "charStart": 17,
+            "charEnd": 19
+          },
+          {
+            "original": "печален",
+            "pronunciation": "PEE-CHA-LYEN",
+            "meaning": "sorrowful",
+            "charStart": 20,
+            "charEnd": 27
+          },
+          {
+            "original": "я",
+            "pronunciation": "YA",
+            "meaning": "I",
+            "charStart": 28,
+            "charEnd": 29
+          }
+        ]
+      },
+      {
+        "startMs": 48000,
+        "endMs": 53000,
+        "original": "Утешительна мне судьба моя:",
+        "pronunciation": "OO-TYE-SHEE-TYEL-NA MNYE SOOD-BA MA-YA",
+        "translation": "My fate is a comfort to me:",
+        "words": [
+          {
+            "original": "Утешительна",
+            "pronunciation": "OO-TYE-SHEE-TYEL-NA",
+            "meaning": "comforting",
+            "charStart": 0,
+            "charEnd": 11
+          },
+          {
+            "original": "мне",
+            "pronunciation": "MNYE",
+            "meaning": "to me",
+            "charStart": 12,
+            "charEnd": 15
+          },
+          {
+            "original": "судьба",
+            "pronunciation": "SOOD-BA",
+            "meaning": "fate",
+            "charStart": 16,
+            "charEnd": 22
+          },
+          {
+            "original": "моя",
+            "pronunciation": "MA-YA",
+            "meaning": "my",
+            "charStart": 23,
+            "charEnd": 26
+          }
+        ]
+      },
+      {
+        "startMs": 53000,
+        "endMs": 58000,
+        "original": "Всё, что лучшего в жизни Бог дал нам,",
+        "pronunciation": "FSYO SHTO LOOCH-SHE-VA V ZHYZ-NEE BOKH DAL NAM",
+        "translation": "All the best that God gave us in life,",
+        "words": [
+          {
+            "original": "Всё",
+            "pronunciation": "FSYO",
+            "meaning": "everything",
+            "charStart": 0,
+            "charEnd": 3
+          },
+          {
+            "original": "что",
+            "pronunciation": "SHTO",
+            "meaning": "that, which",
+            "charStart": 5,
+            "charEnd": 8
+          },
+          {
+            "original": "лучшего",
+            "pronunciation": "LOOCH-SHE-VA",
+            "meaning": "of the best",
+            "charStart": 9,
+            "charEnd": 16
+          },
+          {
+            "original": "в",
+            "pronunciation": "V",
+            "meaning": "in, at",
+            "charStart": 17,
+            "charEnd": 18
+          },
+          {
+            "original": "жизни",
+            "pronunciation": "ZHYZ-NEE",
+            "meaning": "life",
+            "charStart": 19,
+            "charEnd": 24
+          },
+          {
+            "original": "Бог",
+            "pronunciation": "BOKH",
+            "meaning": "God",
+            "charStart": 25,
+            "charEnd": 28
+          },
+          {
+            "original": "дал",
+            "pronunciation": "DAL",
+            "meaning": "gave",
+            "charStart": 29,
+            "charEnd": 32
+          },
+          {
+            "original": "нам",
+            "pronunciation": "NAM",
+            "meaning": "to us",
+            "charStart": 33,
+            "charEnd": 36
+          }
+        ]
+      },
+      {
+        "startMs": 58000,
+        "endMs": 63000,
+        "original": "В жертву отдал я огневым глазам!",
+        "pronunciation": "V ZHERT-VOO AD-DAL YA AG-NEE-VYM GLA-ZAM",
+        "translation": "I gave in sacrifice to those fiery eyes!",
+        "words": [
+          {
+            "original": "В",
+            "pronunciation": "V",
+            "meaning": "in, at",
+            "charStart": 0,
+            "charEnd": 1
+          },
+          {
+            "original": "жертву",
+            "pronunciation": "ZHERT-VOO",
+            "meaning": "sacrifice",
+            "charStart": 2,
+            "charEnd": 8
+          },
+          {
+            "original": "отдал",
+            "pronunciation": "AD-DAL",
+            "meaning": "gave up, gave away",
+            "charStart": 9,
+            "charEnd": 14
+          },
+          {
+            "original": "я",
+            "pronunciation": "YA",
+            "meaning": "I",
+            "charStart": 15,
+            "charEnd": 16
+          },
+          {
+            "original": "огневым",
+            "pronunciation": "AG-NEE-VYM",
+            "meaning": "fiery",
+            "charStart": 17,
+            "charEnd": 24
+          },
+          {
+            "original": "глазам",
+            "pronunciation": "GLA-ZAM",
+            "meaning": "to the eyes",
+            "charStart": 25,
+            "charEnd": 31
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ru-rap-ne-vinoven",
+    "title": "Не виновен",
+    "artist": "Icegergert, A-THIS 52",
+    "language": "russian",
+    "genre": "rap",
+    "difficulty": null,
+    "audioPath": null,
+    "coverPath": null,
+    "listenOnly": true,
+    "explicit": true,
+    "titleTranslation": "Not guilty",
+    "titleWords": [
+      {
+        "original": "Не",
+        "pronunciation": "NEE",
+        "meaning": "not",
+        "charStart": 0,
+        "charEnd": 2
+      },
+      {
+        "original": "виновен",
+        "pronunciation": "VEE-NO-VYEN",
+        "meaning": "guilty (short form, about a man)",
+        "charStart": 3,
+        "charEnd": 10
+      }
+    ],
+    "lines": [],
+    "lesson": [
+      {
+        "startMs": 2000,
+        "endMs": 6000,
+        "original": "Он не виновен.",
+        "pronunciation": "ON NEE VEE-NO-VYEN",
+        "translation": "He is not guilty.",
+        "words": [
+          {
+            "original": "Он",
+            "pronunciation": "ON",
+            "meaning": "he",
+            "charStart": 0,
+            "charEnd": 2
+          },
+          {
+            "original": "не",
+            "pronunciation": "NEE",
+            "meaning": "not",
+            "charStart": 3,
+            "charEnd": 5
+          },
+          {
+            "original": "виновен",
+            "pronunciation": "VEE-NO-VYEN",
+            "meaning": "guilty (short form, about a man)",
+            "charStart": 6,
+            "charEnd": 13
+          }
+        ]
+      },
+      {
+        "startMs": 6000,
+        "endMs": 10000,
+        "original": "Суд начинается утром.",
+        "pronunciation": "SOOT NA-CHEE-NA-YE-TSA OOT-RAM",
+        "translation": "The trial starts in the morning.",
+        "words": [
+          {
+            "original": "Суд",
+            "pronunciation": "SOOT",
+            "meaning": "court, trial",
+            "charStart": 0,
+            "charEnd": 3
+          },
+          {
+            "original": "начинается",
+            "pronunciation": "NA-CHEE-NA-YE-TSA",
+            "meaning": "starts",
+            "charStart": 4,
+            "charEnd": 14
+          },
+          {
+            "original": "утром",
+            "pronunciation": "OOT-RAM",
+            "meaning": "in the morning",
+            "charStart": 15,
+            "charEnd": 20
+          }
+        ]
+      },
+      {
+        "startMs": 10000,
+        "endMs": 14000,
+        "original": "Судья слушает свидетеля.",
+        "pronunciation": "SOOD-YA SLOO-SHA-YET SVEE-DYE-TYE-LYA",
+        "translation": "The judge listens to the witness.",
+        "words": [
+          {
+            "original": "Судья",
+            "pronunciation": "SOOD-YA",
+            "meaning": "judge",
+            "charStart": 0,
+            "charEnd": 5
+          },
+          {
+            "original": "слушает",
+            "pronunciation": "SLOO-SHA-YET",
+            "meaning": "listens to",
+            "charStart": 6,
+            "charEnd": 13
+          },
+          {
+            "original": "свидетеля",
+            "pronunciation": "SVEE-DYE-TYE-LYA",
+            "meaning": "witness (object form)",
+            "charStart": 14,
+            "charEnd": 23
+          }
+        ]
+      },
+      {
+        "startMs": 14000,
+        "endMs": 18000,
+        "original": "Адвокат говорит правду.",
+        "pronunciation": "AD-VA-KAT GA-VA-REET PRAV-DOO",
+        "translation": "The lawyer tells the truth.",
+        "words": [
+          {
+            "original": "Адвокат",
+            "pronunciation": "AD-VA-KAT",
+            "meaning": "lawyer",
+            "charStart": 0,
+            "charEnd": 7
+          },
+          {
+            "original": "говорит",
+            "pronunciation": "GA-VA-REET",
+            "meaning": "speaks, tells",
+            "charStart": 8,
+            "charEnd": 15
+          },
+          {
+            "original": "правду",
+            "pronunciation": "PRAV-DOO",
+            "meaning": "truth (object form)",
+            "charStart": 16,
+            "charEnd": 22
+          }
+        ]
+      },
+      {
+        "startMs": 18000,
+        "endMs": 22000,
+        "original": "У нас нет доказательств.",
+        "pronunciation": "OO NAS NYET DA-KA-ZA-TYELSTV",
+        "translation": "We have no evidence.",
+        "words": [
+          {
+            "original": "У",
+            "pronunciation": "OO",
+            "meaning": "at, by (shows who has something)",
+            "charStart": 0,
+            "charEnd": 1
+          },
+          {
+            "original": "нас",
+            "pronunciation": "NAS",
+            "meaning": "us",
+            "charStart": 2,
+            "charEnd": 5
+          },
+          {
+            "original": "нет",
+            "pronunciation": "NYET",
+            "meaning": "there is no",
+            "charStart": 6,
+            "charEnd": 9
+          },
+          {
+            "original": "доказательств",
+            "pronunciation": "DA-KA-ZA-TYELSTV",
+            "meaning": "evidence, proof (after нет)",
+            "charStart": 10,
+            "charEnd": 23
+          }
+        ]
+      },
+      {
+        "startMs": 22000,
+        "endMs": 26000,
+        "original": "Это была моя ошибка.",
+        "pronunciation": "E-TA BY-LA MA-YA A-SHIB-KA",
+        "translation": "It was my mistake.",
+        "words": [
+          {
+            "original": "Это",
+            "pronunciation": "E-TA",
+            "meaning": "this, it",
+            "charStart": 0,
+            "charEnd": 3
+          },
+          {
+            "original": "была",
+            "pronunciation": "BY-LA",
+            "meaning": "was",
+            "charStart": 4,
+            "charEnd": 8
+          },
+          {
+            "original": "моя",
+            "pronunciation": "MA-YA",
+            "meaning": "my",
+            "charStart": 9,
+            "charEnd": 12
+          },
+          {
+            "original": "ошибка",
+            "pronunciation": "A-SHIB-KA",
+            "meaning": "mistake",
+            "charStart": 13,
+            "charEnd": 19
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ru-rap-rvanye-dzhinsy",
+    "title": "Рваные джинсы",
+    "artist": "Eldzhey",
+    "language": "russian",
+    "genre": "rap",
+    "difficulty": null,
+    "audioPath": null,
+    "coverPath": null,
+    "listenOnly": true,
+    "explicit": false,
+    "titleTranslation": "Ripped jeans",
+    "titleWords": [
+      {
+        "original": "Рваные",
+        "pronunciation": "RVA-NY-YE",
+        "meaning": "ripped, torn (plural)",
+        "charStart": 0,
+        "charEnd": 6
+      },
+      {
+        "original": "джинсы",
+        "pronunciation": "DZHIN-SY",
+        "meaning": "jeans (always plural)",
+        "charStart": 7,
+        "charEnd": 13
+      }
+    ],
+    "lines": [],
+    "lesson": [
+      {
+        "startMs": 2000,
+        "endMs": 6000,
+        "original": "Я купила новые джинсы.",
+        "pronunciation": "YA KOO-PEE-LA NO-VY-YE DZHIN-SY",
+        "translation": "I bought new jeans.",
+        "words": [
+          {
+            "original": "Я",
+            "pronunciation": "YA",
+            "meaning": "I",
+            "charStart": 0,
+            "charEnd": 1
+          },
+          {
+            "original": "купила",
+            "pronunciation": "KOO-PEE-LA",
+            "meaning": "bought (said by a woman)",
+            "charStart": 2,
+            "charEnd": 8
+          },
+          {
+            "original": "новые",
+            "pronunciation": "NO-VY-YE",
+            "meaning": "new (plural)",
+            "charStart": 9,
+            "charEnd": 14
+          },
+          {
+            "original": "джинсы",
+            "pronunciation": "DZHIN-SY",
+            "meaning": "jeans",
+            "charStart": 15,
+            "charEnd": 21
+          }
+        ]
+      },
+      {
+        "startMs": 6000,
+        "endMs": 10000,
+        "original": "Эта куртка мне мала.",
+        "pronunciation": "E-TA KOORT-KA MNYE MA-LA",
+        "translation": "This jacket is too small for me.",
+        "words": [
+          {
+            "original": "Эта",
+            "pronunciation": "E-TA",
+            "meaning": "this",
+            "charStart": 0,
+            "charEnd": 3
+          },
+          {
+            "original": "куртка",
+            "pronunciation": "KOORT-KA",
+            "meaning": "jacket",
+            "charStart": 4,
+            "charEnd": 10
+          },
+          {
+            "original": "мне",
+            "pronunciation": "MNYE",
+            "meaning": "for me",
+            "charStart": 11,
+            "charEnd": 14
+          },
+          {
+            "original": "мала",
+            "pronunciation": "MA-LA",
+            "meaning": "too small",
+            "charStart": 15,
+            "charEnd": 19
+          }
+        ]
+      },
+      {
+        "startMs": 10000,
+        "endMs": 14000,
+        "original": "Где мои чёрные кроссовки?",
+        "pronunciation": "GDYE MA-EE CHOR-NY-YE KRA-SOF-KEE",
+        "translation": "Where are my black sneakers?",
+        "words": [
+          {
+            "original": "Где",
+            "pronunciation": "GDYE",
+            "meaning": "where",
+            "charStart": 0,
+            "charEnd": 3
+          },
+          {
+            "original": "мои",
+            "pronunciation": "MA-EE",
+            "meaning": "my (plural)",
+            "charStart": 4,
+            "charEnd": 7
+          },
+          {
+            "original": "чёрные",
+            "pronunciation": "CHOR-NY-YE",
+            "meaning": "black (plural)",
+            "charStart": 8,
+            "charEnd": 14
+          },
+          {
+            "original": "кроссовки",
+            "pronunciation": "KRA-SOF-KEE",
+            "meaning": "sneakers",
+            "charStart": 15,
+            "charEnd": 24
+          }
+        ]
+      },
+      {
+        "startMs": 14000,
+        "endMs": 18000,
+        "original": "Мне нравится твой стиль.",
+        "pronunciation": "MNYE NRA-VEE-TSA TVOY STEEL",
+        "translation": "I like your style.",
+        "words": [
+          {
+            "original": "Мне",
+            "pronunciation": "MNYE",
+            "meaning": "to me",
+            "charStart": 0,
+            "charEnd": 3
+          },
+          {
+            "original": "нравится",
+            "pronunciation": "NRA-VEE-TSA",
+            "meaning": "is pleasing (used for \"like\")",
+            "charStart": 4,
+            "charEnd": 12
+          },
+          {
+            "original": "твой",
+            "pronunciation": "TVOY",
+            "meaning": "your",
+            "charStart": 13,
+            "charEnd": 17
+          },
+          {
+            "original": "стиль",
+            "pronunciation": "STEEL",
+            "meaning": "style",
+            "charStart": 18,
+            "charEnd": 23
+          }
+        ]
+      },
+      {
+        "startMs": 18000,
+        "endMs": 22000,
+        "original": "Рубашка висит в шкафу.",
+        "pronunciation": "ROO-BASH-KA VEE-SEET F SHKA-FOO",
+        "translation": "The shirt is hanging in the closet.",
+        "words": [
+          {
+            "original": "Рубашка",
+            "pronunciation": "ROO-BASH-KA",
+            "meaning": "shirt",
+            "charStart": 0,
+            "charEnd": 7
+          },
+          {
+            "original": "висит",
+            "pronunciation": "VEE-SEET",
+            "meaning": "hangs",
+            "charStart": 8,
+            "charEnd": 13
+          },
+          {
+            "original": "в",
+            "pronunciation": "F",
+            "meaning": "in",
+            "charStart": 14,
+            "charEnd": 15
+          },
+          {
+            "original": "шкафу",
+            "pronunciation": "SHKA-FOO",
+            "meaning": "closet, wardrobe",
+            "charStart": 16,
+            "charEnd": 21
+          }
+        ]
+      },
+      {
+        "startMs": 22000,
+        "endMs": 26000,
+        "original": "Сколько стоит эта футболка?",
+        "pronunciation": "SKOL-KA STO-EET E-TA FOOD-BOL-KA",
+        "translation": "How much does this T-shirt cost?",
+        "words": [
+          {
+            "original": "Сколько",
+            "pronunciation": "SKOL-KA",
+            "meaning": "how much",
+            "charStart": 0,
+            "charEnd": 7
+          },
+          {
+            "original": "стоит",
+            "pronunciation": "STO-EET",
+            "meaning": "costs",
+            "charStart": 8,
+            "charEnd": 13
+          },
+          {
+            "original": "эта",
+            "pronunciation": "E-TA",
+            "meaning": "this",
+            "charStart": 14,
+            "charEnd": 17
+          },
+          {
+            "original": "футболка",
+            "pronunciation": "FOOD-BOL-KA",
+            "meaning": "T-shirt",
+            "charStart": 18,
+            "charEnd": 26
+          }
+        ]
+      }
+    ]
+  }
+]
